@@ -1,0 +1,10 @@
+[package]
+name = "file_organizer"
+version = "0.1.0"
+edition = "2024"
+[dependencies]
+walkdir = "2.4.0"
+chrono = "0.4"
+notify = "6.1"
+lazy_static = "1.4"
+
