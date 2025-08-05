@@ -3,8 +3,10 @@
 
 > The Rusty Watcher Who Never Sleeps
 
-TidyCrab is your AI-free, anxiety-free, always-on digital janitor — forged in Rust and engineered for perfection.
+TidyCrab is your AI-free, anxiety-free, always-on digital janitor, forged in Rust and engineered for perfection.
 It watches your messy directories in real time, detects clutter like a paranoid hacker scanning logs, and organizes everything by file type and modification date with zero complaints and blazing speed.
+
+
 
 Forget drag-and-drop. Forget desktop shortcuts. Forget forgetting.
 
@@ -29,6 +31,7 @@ Whether you're a chaotic developer, a desktop hoarder, or just tired of /Downloa
 git clone https://github.com/yatharth1444/tidyCrab_Rust.git
 cd tidyCrab_Rust
 cargo build --release
+```
+The sole motive of this rust based project is to make file setup and directories monitoring feasible, when I worked on a SIEM Tool. Log analysis was a tough nut to crack and this tool makes somewhat organizing files and directories for you easier 
 
-
-
+## More on the way
